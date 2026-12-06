@@ -5,9 +5,13 @@
 Build a high-precision fixed-rate bullet bond pricing engine supporting coupon and zero-coupon bonds. It calculates coupon cash flows, accrued interest, clean and dirty prices, Macaulay and modified duration, convexity, DV01, and yield sensitivity. A separate constant-elasticity demand module implements Q(P) = Q0 × (P/P0)^(-ε); it is independent of yield sensitivity.
 
 Candidate: Veda Sri Konduru
+
 Institution: VIT-AP University
+
 Roll Number: 23BCE7138
+
 GitHub Repository: https://github.com/Veda-00/yubibond
+
 Submission Commit SHA: cbffdd684d6e15c810e40aeb64454cb58a1f1ff3
 
 ## 2. Solution Approach with usecase
