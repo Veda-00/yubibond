@@ -1,0 +1,6 @@
+# Domain+demand test run (JUnit 5 console launcher, openjdk version "21.0.13.1" 2026-11-17), 2026-12-06T04:32:58Z
+# Scope: com.yubi.bond.domain + com.yubi.bond.demand only. Spring/REST tests were NOT executed.
+[        96 tests found           ]
+[         0 tests skipped         ]
+[        96 tests successful      ]
+[         0 tests failed          ]

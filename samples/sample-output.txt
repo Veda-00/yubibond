@@ -1,0 +1,43 @@
+=== Sample 1: 5.75% semi-annual, 30/360, matures 2017-11-15, yield 6.5% ===
+  settlement          : 2008-02-15
+  previous / next cpn : 2007-11-15 / 2008-05-15
+  dirty price         : 96.07186162
+  accrued interest    : 1.43750000
+  clean price         : 94.63436162
+  clean price per 100 : 94.634362
+  Macaulay duration   : 7.41648470 yrs
+  Modified duration   : 7.18303603
+  Convexity           : 64.89774457
+  DV01 (per 1bp)      : 0.06900876
+  cash flows remaining: 20
+
+=== Sample 2: 7.5% semi-annual, ACT/ACT ICMA, face 1,000,000, matures 2031-08-31, yield 6.8% ===
+  settlement          : 2026-12-08
+  previous / next cpn : 2026-08-31 / 2027-02-28
+  dirty price         : 1048251.08824252
+  accrued interest    : 20511.04972376
+  clean price         : 1027740.03851876
+  clean price per 100 : 102.774004
+  Macaulay duration   : 3.99937883 yrs
+  Modified duration   : 3.86787121
+  Convexity           : 18.54428816
+  DV01 (per 1bp)      : 405.45002054
+  cash flows remaining: 10
+
+=== Sample 3: 5-year zero-coupon, annual compounding, yield 7% ===
+  settlement          : 2026-12-06
+  previous / next cpn : 2026-12-06 / 2027-12-06
+  dirty price         : 712.98617948
+  accrued interest    : 0.00000000
+  clean price         : 712.98617948
+  clean price per 100 : 71.298618
+  Macaulay duration   : 5.00000000 yrs
+  Modified duration   : 4.67289720
+  Convexity           : 26.20316185
+  DV01 (per 1bp)      : 0.33317111
+  cash flows remaining: 5
+    #1 2027-12-06 coupon=0.00000000 principal=0.00000000 total=0.00000000
+    #2 2028-12-06 coupon=0.00000000 principal=0.00000000 total=0.00000000
+    #3 2029-12-06 coupon=0.00000000 principal=0.00000000 total=0.00000000
+    #4 2030-12-06 coupon=0.00000000 principal=0.00000000 total=0.00000000
+    #5 2031-12-06 coupon=0.00000000 principal=1000.00000000 total=1000.00000000

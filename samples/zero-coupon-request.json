@@ -1,0 +1,9 @@
+{
+  "faceValue": 1000,
+  "couponRate": 0,
+  "frequency": 1,
+  "maturityDate": "2031-12-06",
+  "settlementDate": "2026-12-06",
+  "dayCount": "ACT_ACT_ICMA",
+  "yield": 0.07
+}

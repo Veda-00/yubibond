@@ -1,0 +1,12 @@
+{
+  "bond": {
+    "faceValue": 1000000,
+    "couponRate": 0.075,
+    "frequency": 2,
+    "maturityDate": "2031-08-31",
+    "settlementDate": "2026-12-08",
+    "dayCount": "ACT_ACT_ICMA",
+    "yield": 0.068
+  },
+  "shiftsBps": [-100, -10, -1, 1, 10, 100]
+}

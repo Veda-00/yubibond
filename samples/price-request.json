@@ -1,0 +1,10 @@
+{
+  "faceValue": 100,
+  "couponRate": 0.0575,
+  "frequency": 2,
+  "maturityDate": "2017-11-15",
+  "settlementDate": "2008-02-15",
+  "dayCount": "THIRTY_360_BOND_BASIS",
+  "yield": 0.065,
+  "includeCashFlows": true
+}
