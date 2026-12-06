@@ -50,7 +50,7 @@ The engine prioritizes deterministic decimal arithmetic and a testable, framewor
 
 Business-day adjustments, ex-coupon periods, yield solving, and issue-date schedules are not implemented. The demand model is a static single-good model with elasticity ε in (0, 20], and is library-only. High-volume concurrency and production-scale performance require further benchmarking.
 
-## 8. AI Assistance Audit Log (Mandatory)
+## 8. AI Assistance Audit Log 
 
 Claude Code was used during implementation and debugging; ChatGPT was also used for review and development guidance. AI-generated code and suggestions were reviewed and tested.
 
